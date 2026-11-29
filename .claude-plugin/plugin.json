@@ -1,0 +1,14 @@
+{
+  "name": "apple-hig-review",
+  "displayName": "Apple HIG Review",
+  "version": "1.0.0",
+  "description": "Review an Apple-platform app against Apple's Human Interface Guidelines: downloads the HIG, maps the project, runs specialist reviewers per area, verifies their findings and writes a report plus a patch of recommended fixes.",
+  "author": {
+    "name": "Neil Johnson",
+    "url": "https://bzwrd.co.uk"
+  },
+  "homepage": "https://github.com/Zesty0wl/apple-hig-review",
+  "repository": "https://github.com/Zesty0wl/apple-hig-review",
+  "license": "MIT",
+  "keywords": ["apple", "hig", "human-interface-guidelines", "ios", "ipados", "macos", "swiftui", "uikit", "accessibility", "design-review", "ux"]
+}

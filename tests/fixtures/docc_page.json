@@ -1,0 +1,28 @@
+{
+  "metadata": {"title": "Example Controls", "customMetadata": {"supported-platforms": "iOS, iPadOS"}},
+  "abstract": [{"type": "text", "text": "A made-up page in the DocC render format, used to test the converter."}],
+  "hierarchy": {"paths": [["doc://com.apple.HIG/design/Human-Interface-Guidelines", "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"]]},
+  "references": {
+    "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {"title": "Components", "url": "/design/human-interface-guidelines/components"},
+    "doc://com.apple.HIG/design/Human-Interface-Guidelines/buttons": {"title": "Buttons", "url": "/design/human-interface-guidelines/buttons", "type": "topic"}
+  },
+  "primaryContentSections": [{"kind": "content", "content": [
+    {"type": "heading", "level": 2, "text": "Best practices"},
+    {"type": "paragraph", "inlineContent": [
+      {"type": "text", "text": "Make every control at least "},
+      {"type": "strong", "inlineContent": [{"type": "text", "text": "44x44 points"}]},
+      {"type": "text", "text": ". See "},
+      {"type": "reference", "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/buttons", "isActive": true},
+      {"type": "text", "text": "."}
+    ]},
+    {"type": "unorderedList", "items": [
+      {"content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Label icon-only controls."}]}]},
+      {"content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Prefer undo to confirmation."}]}]}
+    ]},
+    {"type": "aside", "style": "note", "name": "Note", "content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "This text is invented for tests."}]}]},
+    {"type": "tabNavigator", "tabs": [
+      {"title": "iOS", "content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "iOS tab text."}]}]},
+      {"title": "macOS", "content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "macOS tab text."}]}]}
+    ]}
+  ]}]
+}

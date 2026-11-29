@@ -1,0 +1,17 @@
+{
+  "name": "bzwrd",
+  "description": "Developer tools from bzwrd",
+  "owner": {
+    "name": "Neil Johnson",
+    "url": "https://bzwrd.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "apple-hig-review",
+      "source": "./",
+      "description": "Review an Apple-platform app against Apple's Human Interface Guidelines with specialist agents, then get a report and a patch of fixes.",
+      "category": "development",
+      "tags": ["apple", "hig", "ios", "accessibility", "design-review"]
+    }
+  ]
+}

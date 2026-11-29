@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0B0C0E"/>
+  <!-- A phone outline with interface rows: the app under review -->
+  <rect x="292" y="168" width="360" height="688" rx="72" fill="#121419" stroke="#F4F5F7" stroke-width="22"/>
+  <rect x="352" y="268" width="240" height="34" rx="17" fill="#2A2E35"/>
+  <rect x="352" y="340" width="168" height="34" rx="17" fill="#2A2E35"/>
+  <rect x="352" y="412" width="240" height="96" rx="18" fill="#1A1D22" stroke="#2A2E35" stroke-width="6"/>
+  <rect x="352" y="540" width="200" height="34" rx="17" fill="#2A2E35"/>
+  <!-- Magnifier with a check: reviewed against the guidelines; Volt is the one accent -->
+  <circle cx="640" cy="640" r="150" fill="#0B0C0E" stroke="#F4F5F7" stroke-width="30"/>
+  <line x1="748" y1="748" x2="852" y2="852" stroke="#F4F5F7" stroke-width="44" stroke-linecap="round"/>
+  <polyline points="572,642 624,694 712,592" fill="none" stroke="#CCFF00" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

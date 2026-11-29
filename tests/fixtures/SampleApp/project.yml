@@ -1,0 +1,12 @@
+name: SampleApp
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  SampleApp:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"

@@ -1,0 +1,68 @@
+{
+  "_about": "Which HIG pages each specialist reads, and which project features switch optional pages on. Slugs are HIG page names (the Markdown file is <slug>.md in the HIG cache).",
+  "areas": {
+    "accessibility": {
+      "agent": "hig-accessibility",
+      "title": "Accessibility",
+      "pages": ["accessibility", "voiceover", "inclusion", "right-to-left", "gestures"],
+      "also": ["typography", "color", "buttons"]
+    },
+    "typography-color": {
+      "agent": "hig-typography-color",
+      "title": "Typography, colour and materials",
+      "pages": ["typography", "color", "dark-mode", "materials", "sf-symbols", "icons", "branding", "images"],
+      "also": ["accessibility"]
+    },
+    "layout-navigation": {
+      "agent": "hig-layout-navigation",
+      "title": "Layout and navigation",
+      "pages": ["layout", "layout-and-organization", "navigation-and-search", "tab-bars", "toolbars", "sidebars",
+                "split-views", "modality", "sheets", "popovers", "scroll-views", "lists-and-tables", "collections",
+                "searching", "search-fields", "going-full-screen", "multitasking"],
+      "platform_pages": {"iOS": ["designing-for-ios"], "iPadOS": ["designing-for-ipados"], "macOS": ["designing-for-macos", "windows", "the-menu-bar"],
+                         "watchOS": ["designing-for-watchos"], "tvOS": ["designing-for-tvos"], "visionOS": ["designing-for-visionos", "spatial-layout", "ornaments"]}
+    },
+    "controls-input": {
+      "agent": "hig-controls-input",
+      "title": "Controls and input",
+      "pages": ["buttons", "menus", "pull-down-buttons", "pop-up-buttons", "context-menus", "edit-menus",
+                "segmented-controls", "toggles", "pickers", "sliders", "steppers", "text-fields", "text-views",
+                "entering-data", "keyboards", "virtual-keyboards", "labels", "gestures", "pointing-devices",
+                "focus-and-selection", "drag-and-drop", "selection-and-input"]
+    },
+    "feedback-flows": {
+      "agent": "hig-feedback-flows",
+      "title": "Feedback, flows and data",
+      "pages": ["feedback", "alerts", "action-sheets", "undo-and-redo", "loading", "progress-indicators",
+                "onboarding", "launching", "managing-accounts", "privacy", "settings", "offering-help",
+                "playing-haptics", "writing", "file-management", "collaboration-and-sharing", "activity-views"]
+    },
+    "motion-performance": {
+      "agent": "hig-motion-performance",
+      "title": "Motion and performance",
+      "pages": ["motion", "playing-haptics", "loading", "charts", "charting-data", "playing-video", "playing-audio"]
+    },
+    "platform-features": {
+      "agent": "hig-platform-features",
+      "title": "System features and technologies",
+      "pages": ["notifications", "managing-notifications", "app-icons"],
+      "feature_pages": {
+        "widgets": ["widgets"],
+        "Live Activities": ["live-activities"],
+        "controls (iOS 18)": ["controls"],
+        "App Intents / Shortcuts": ["app-shortcuts", "siri"],
+        "Sign in with Apple": ["sign-in-with-apple"],
+        "push notifications": ["notifications", "managing-notifications"],
+        "in-app purchase": ["apple-in-app-purchase"],
+        "web views": ["web-views"],
+        "maps": ["maps"],
+        "charts": ["charts"],
+        "account deletion": ["managing-accounts"]
+      }
+    }
+  },
+  "support": {
+    "verifier": "hig-verifier",
+    "fixer": "hig-fixer"
+  }
+}

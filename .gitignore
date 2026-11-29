@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+hig-review/
+# Never commit Apple's HIG text
+hig/
